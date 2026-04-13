@@ -3,4 +3,4 @@ pandas
 numpy
 plotly
 scikit-learn
-imbalanced-learn
+imbalanced-learn>=0.10.0
